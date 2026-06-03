@@ -1,0 +1,32 @@
+{
+  "name": "automation_practice",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.1",
+    "eslint": "^10.4.0",
+    "globals": "^17.6.0",
+    "playwright-zephyr": "^1.2.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.59.4"
+  },
+  "dependencies": {
+    "@types/filesystem": "^0.0.36",
+    "@types/jsonfile": "^6.1.4",
+    "fs": "^0.0.1-security",
+    "json-file": "^0.1.0",
+    "jsonfile": "^6.2.1",
+    "uuid": "^14.0.0"
+  }
+}
